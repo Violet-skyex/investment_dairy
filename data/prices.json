@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-11-28T02:33:58.514517+00:00",
-  "date": "2026-11-28",
+  "updated_at": "2026-12-01T04:04:52.827988+00:00",
+  "date": "2026-12-01",
   "prices": {
     "DRAM": {
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "volume": 31428672
+      "open": 40.22,
+      "close": 40.93,
+      "high": 42.0,
+      "low": 39.95,
+      "volume": 46692100
     },
     "QQQ": {
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "volume": 35503690
+      "open": 655.79,
+      "close": 658.15,
+      "high": 661.76,
+      "low": 653.39,
+      "volume": 50056100
     },
     "QQQM": {
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "volume": 3614001
+      "open": 270.07,
+      "close": 270.85,
+      "high": 272.5,
+      "low": 269.04,
+      "volume": 4645300
     },
     "SOXX": {
-      "open": NaN,
-      "close": NaN,
-      "high": NaN,
-      "low": NaN,
-      "volume": 38944258
+      "open": 137.15,
+      "close": 137.91,
+      "high": 139.99,
+      "low": 136.26,
+      "volume": 34720600
     }
   }
 }
